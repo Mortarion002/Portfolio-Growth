@@ -1,0 +1,37 @@
+# Aman Kumar · GTM Engineer
+
+> GTM engineer building outbound, attribution and AI signal systems for early-stage startups. Based in Kanpur, India, open to remote roles.
+
+Aman works where growth meets AI automation. In 2026 he ran outbound, fixed attribution, wrote SEO content and built signal bots for three early-stage startups. He is looking for GTM Engineer, RevOps and Growth roles at early-stage startups, remote anywhere or on-site in India.
+
+## Experience
+
+- Elvan (Starlink Media OPC Pvt. Ltd.), Growth & GTM Intern, Mar 2026 to now, remote. Outbound across 2,000+ contacts (Apollo, Clay, SmartLeads); traced zero recorded conversions to malformed UTMs on 8 of 9 campaigns and fixed tracking at signup; built Reddit Radar, an X agent and a signal dashboard; ran the Product Hunt launch.
+- Sentrup, SEO & AI Content Writing Intern, Aug 2026 to Nov 2026, remote. SEO and AEO blog posts, site SEO audit, keyword and competitor research.
+- Meet My Paws, Marketing & Community Growth Intern, Aug 2026 to Nov 2026, remote, UK startup. Community and local growth in New York.
+- Landmine Soft, Software Engineer Intern, Mar 2026 to Apr 2026, remote. Django REST Framework backend.
+
+## Impact (Elvan, 2026)
+
+- 2,000+ contacts in outbound campaigns he built and ran
+- 8 of 9 campaigns had broken UTMs; tracking fixed at signup
+- 4.8x more impressions on days with outbound engagement, versus posting only
+- #1 in India for "5-star reviews", and #2 in the US
+
+## Selected projects
+
+- Reddit Radar: finds buying signals on Reddit, scores them and drafts replies for a person to send. https://github.com/Mortarion002/Reddit-Radar
+- Elvan Signal Dashboard: one screen for Reddit, X, HN and Product Hunt signals plus campaign clicks. https://elvan-dashboard.vercel.app
+- Elvan X Agent: scans four communities, ranks conversations and sends a Telegram digest. https://github.com/Mortarion002/Auto_Bot
+- CalcBody: seven health calculators and a blog, built to rank in search and AI answers. https://calcbody.vercel.app
+- CX Community Signal Monitor: classifies customer-experience pain points from Reddit. https://github.com/Mortarion002/CX-Community-Signal-Monitor
+- InkRift Tales: YouTube channel where every video and voiceover is AI-made. https://www.youtube.com/@InkRiftTales
+- Crypto Pulse: crypto market sentiment from live Binance data. https://crypto-pulse-red.vercel.app
+
+## Links
+
+- Site: https://amankumar002.vercel.app
+- GitHub: https://github.com/Mortarion002
+- YouTube: https://www.youtube.com/@InkRiftTales
+- LinkedIn: [LINKEDIN URL]
+- Email: [EMAIL]
