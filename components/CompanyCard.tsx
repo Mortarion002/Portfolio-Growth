@@ -30,7 +30,7 @@ export function CompanyLogo({
     <span
       aria-hidden
       style={{
-        width: size,
+        width: size * (company.logoAspect ?? 1),
         height: size,
         maskImage: `url(${company.logo})`,
         WebkitMaskImage: `url(${company.logo})`,

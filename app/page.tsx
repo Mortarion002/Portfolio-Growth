@@ -17,7 +17,7 @@ const personJsonLd = {
   name: site.name,
   jobTitle: site.jobTitle,
   url: site.url,
-  sameAs: [site.github, site.linkedin, site.youtube].filter((u) => !isPlaceholder(u)),
+  sameAs: [site.github, site.linkedin, site.x, site.youtube].filter((u) => !isPlaceholder(u)),
 };
 
 export default function Home() {

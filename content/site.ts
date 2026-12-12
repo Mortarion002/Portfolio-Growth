@@ -19,6 +19,8 @@ export type Company = {
   fullName?: string;
   line: string;
   logo?: string;
+  /** Width-to-height ratio of a wide logo, so it is not shrunk into a square. */
+  logoAspect?: number;
   brandColor?: string;
 };
 export type Stat = { value: string; label: string; source: string; hidden?: boolean };
@@ -59,8 +61,9 @@ export const isPlaceholder = (value: string | undefined) =>
 
 const GITHUB = "https://github.com/Mortarion002";
 const YOUTUBE = "https://www.youtube.com/@InkRiftTales";
-const EMAIL = "[EMAIL]";
-const LINKEDIN = "[LINKEDIN URL]";
+const EMAIL = "resoamankumar@gmail.com";
+const LINKEDIN = "https://www.linkedin.com/in/aman-kumar-537a73296";
+const X = "https://x.com/CloudKnight002";
 const RESUME = "/resume.pdf";
 
 export const site = {
@@ -71,6 +74,7 @@ export const site = {
   github: GITHUB,
   linkedin: LINKEDIN,
   youtube: YOUTUBE,
+  x: X,
   resume: RESUME,
 
   meta: {
@@ -131,12 +135,25 @@ export const site = {
         line: "B2B customer feedback platform",
         logo: "/logos/elvan.svg",
       },
-      { id: "sentrup", name: "Sentrup", line: "AI customer support SaaS" },
-      { id: "meet-my-paws", name: "Meet My Paws", line: "Social app for dog owners, UK" },
+      {
+        id: "sentrup",
+        name: "Sentrup",
+        line: "AI customer support SaaS",
+        logo: "/logos/sentrup.svg",
+        logoAspect: 3.1,
+      },
+      {
+        id: "meet-my-paws",
+        name: "Meet My Paws",
+        line: "Social app for dog owners, UK",
+        logo: "/logos/meet-my-paws.svg",
+      },
       {
         id: "landmine-soft",
         name: "Landmine Soft",
         line: "[ONE LINE: what Landmine Soft does]",
+        logo: "/logos/landmine-soft.svg",
+        logoAspect: 2,
       },
     ] satisfies Company[],
   },
@@ -609,6 +626,7 @@ export const site = {
     links: [
       { label: "LinkedIn", href: LINKEDIN },
       { label: "GitHub", href: GITHUB },
+      { label: "X", href: X },
       { label: "Resume", href: RESUME },
       { label: "YouTube", href: YOUTUBE },
     ] satisfies LinkItem[],
