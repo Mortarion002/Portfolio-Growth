@@ -1,4 +1,5 @@
 import { isPlaceholder, site } from "@/content/site";
+import { ContactIcon } from "./ContactIcon";
 
 const linkButton =
   "inline-flex h-11 w-full items-center justify-center gap-2 rounded-[8px] border border-border px-5 text-[15px] font-medium text-text transition-colors sm:w-auto";
@@ -42,6 +43,7 @@ export function Contact() {
               <li key={link.label}>
                 {isPlaceholder(link.href) ? (
                   <span aria-disabled="true" className={linkButton}>
+                    <ContactIcon name={link.icon} className="text-muted" />
                     {link.label}
                     <span className="font-mono text-[12px] text-faint">{link.href}</span>
                   </span>
@@ -50,8 +52,12 @@ export function Contact() {
                     href={link.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={`${linkButton} hover:bg-surface-hover`}
+                    className={`group ${linkButton} hover:bg-surface-hover`}
                   >
+                    <ContactIcon
+                      name={link.icon}
+                      className="text-muted transition-colors group-hover:text-text"
+                    />
                     {link.label}
                   </a>
                 )}

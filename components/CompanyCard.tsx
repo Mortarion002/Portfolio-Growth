@@ -5,14 +5,19 @@ import { site } from "@/content/site";
 
 export const OPEN_ROLE_EVENT = "open-role";
 
-/** 32px (or given size) logo drawn in currentColor; falls back to the initial in a rounded square. */
+/**
+ * 32px (or given size) logo drawn in currentColor; falls back to the initial in a rounded square.
+ * With `square`, it fits a size-by-size box: the company's square mark if it has one, or the logo shrunk to fit.
+ */
 export function CompanyLogo({
   company,
   size = 32,
+  square = false,
   className = "",
 }: {
   company: Company;
   size?: number;
+  square?: boolean;
   className?: string;
 }) {
   if (!company.logo) {
@@ -26,14 +31,15 @@ export function CompanyLogo({
       </span>
     );
   }
+  const src = square ? (company.mark ?? company.logo) : company.logo;
   return (
     <span
       aria-hidden
       style={{
-        width: size * (company.logoAspect ?? 1),
+        width: square ? size : size * (company.logoAspect ?? 1),
         height: size,
-        maskImage: `url(${company.logo})`,
-        WebkitMaskImage: `url(${company.logo})`,
+        maskImage: `url(${src})`,
+        WebkitMaskImage: `url(${src})`,
       }}
       className={`logo-mask inline-block shrink-0 ${className}`}
     />

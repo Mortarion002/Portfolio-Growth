@@ -35,7 +35,7 @@ export function RoleRow({
           onClick={onToggle}
           className="grid w-full grid-cols-[40px_1fr_auto] items-center gap-x-4 px-4 py-4 text-left transition-colors hover:bg-surface-hover lg:min-h-[88px] lg:grid-cols-12 lg:gap-x-6 lg:py-0"
         >
-          <CompanyLogo company={company} size={40} className="text-text" />
+          <CompanyLogo company={company} size={40} square className="text-text" />
           <span className="min-w-0 lg:col-span-5">
             <span className="text-h3 block text-text">{role.title}</span>
             <span className="text-small block text-muted">

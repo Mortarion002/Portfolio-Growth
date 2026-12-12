@@ -21,6 +21,8 @@ export type Company = {
   logo?: string;
   /** Width-to-height ratio of a wide logo, so it is not shrunk into a square. */
   logoAspect?: number;
+  /** Square version of a wide logo, for small square spots like the experience list. */
+  mark?: string;
   brandColor?: string;
 };
 export type Stat = { value: string; label: string; source: string; hidden?: boolean };
@@ -54,6 +56,9 @@ export type Project = {
 };
 export type HeadlineSegment = { text: string; em?: boolean };
 export type LinkItem = { label: string; href: string };
+
+export type ContactIcon = "linkedin" | "github" | "x" | "resume" | "youtube";
+export type ContactLink = LinkItem & { icon: ContactIcon };
 
 /** True for a value that is still a [placeholder]. */
 export const isPlaceholder = (value: string | undefined) =>
@@ -141,6 +146,7 @@ export const site = {
         line: "AI customer support SaaS",
         logo: "/logos/sentrup.svg",
         logoAspect: 3.1,
+        mark: "/logos/sentrup-mark.svg",
       },
       {
         id: "meet-my-paws",
@@ -624,12 +630,12 @@ export const site = {
     ] satisfies HeadlineSegment[],
     email: EMAIL,
     links: [
-      { label: "LinkedIn", href: LINKEDIN },
-      { label: "GitHub", href: GITHUB },
-      { label: "X", href: X },
-      { label: "Resume", href: RESUME },
-      { label: "YouTube", href: YOUTUBE },
-    ] satisfies LinkItem[],
+      { label: "LinkedIn", href: LINKEDIN, icon: "linkedin" },
+      { label: "GitHub", href: GITHUB, icon: "github" },
+      { label: "X", href: X, icon: "x" },
+      { label: "Resume", href: RESUME, icon: "resume" },
+      { label: "YouTube", href: YOUTUBE, icon: "youtube" },
+    ] satisfies ContactLink[],
   },
 
   footer: {
